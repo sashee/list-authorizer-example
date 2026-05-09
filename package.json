@@ -1,0 +1,13 @@
+{
+  "name": "list-authorizer-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node demo.js"
+  },
+  "dependencies": {
+    "@cedar-policy/cedar-wasm": "^4.10.0"
+  }
+}
